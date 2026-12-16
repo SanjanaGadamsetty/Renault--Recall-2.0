@@ -1,0 +1,6 @@
+{
+  "name": "RECALL 2.0",
+  "description": "Agentic AI for Vehicle History Investigation — Renault-inspired enterprise vehicle history investigation dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
